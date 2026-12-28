@@ -1427,3 +1427,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 /* Wide opening photo in a past event gallery */
 .past-gallery .past-gallery-lead { column-span: all; }
 .past-gallery-lead img { display: block; height: auto; }
+
+/* Announcement strip under the navigation */
+.strip { margin-top: var(--nav-h); background: var(--gold); color: var(--forest); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 24px; padding: 8px 20px; text-align: center; line-height: 1.4; }
+.strip[hidden], .notice[hidden] { display: none; }
+.strip strong { font-weight: 600; margin-right: 8px; }
+.strip a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; }
+.strip:not([hidden]) + .stage { padding-top: 0; }
+.strip:not([hidden]) + .page-hero { margin-top: 0; }
+
+/* January notices */
+.notices { padding: 0; }
+.notices-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+.notice { padding: clamp(40px, 5vw, 72px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.notice--gold { background: var(--gold); color: var(--forest); }
+.notice--stage { background: var(--stage); color: var(--white); }
+.notice h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.1; }
+.notice p { max-width: 32em; line-height: 1.6; }
+.notice .notice-date { font-size: 1.1rem; font-weight: 600; }
+.notice--stage .notice-date { color: var(--gold-lt); }
+.notice .notice-place { font-weight: 500; }
+.notice .notice-price { font-family: var(--font-display); font-size: 1.9rem; line-height: 1.2; margin-top: auto; padding-top: 6px; }
+.notice-price small { font-family: var(--font-body); font-size: 1rem; }
+.two-col--top { align-items: start; }

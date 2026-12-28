@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../style.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,7 +71,7 @@
       "fr",
       "en"
     ],
-    "priceRange": "CHF 70–190",
+    "priceRange": "CHF 35–350",
     "currenciesAccepted": "CHF",
     "paymentAccepted": "TWINT, carte de crédit, virement bancaire, espèces",
     "foundingDate": "2024",
@@ -125,9 +125,12 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Comédie musicale",
-            "description": "Ateliers de comédie musicale (chant, théâtre, mouvement), proposés directement dans les écoles."
-          }
+            "name": "Comédie musicale pour enfants",
+            "description": "Cours de comédie musicale pour les enfants de 6 à 10 ans : le mercredi de 16h à 17h à l'École de Chandieu, Genève.",
+            "url": "https://expressivesinging.ch/comedie-musicale-enfants-geneve.html"
+          },
+          "price": "350",
+          "priceCurrency": "CHF"
         }
       ]
     }
@@ -171,6 +174,12 @@
     </div>
   </nav>
 
+  <!-- ANNOUNCEMENT: hides itself after data-until (main.js) -->
+  <aside class="strip" data-until="2027-01-04T20:30:00+01:00" aria-label="Announcement" data-en-aria-label="Announcement">
+    <p><strong data-en="Monday 4 January, 8.30 pm" data-fr="Lundi 4 janvier, 20h30">Monday 4 January, 8.30 pm</strong> <span data-en="Discovery session of the group class, CHF 35" data-fr="Séance découverte du cours collectif, CHF 35">Discovery session of the group class, CHF 35</span></p>
+    <a href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." target="_blank" rel="noopener" data-en="Book my place" data-fr="Réserver ma place">Book my place</a>
+  </aside>
+
   <!-- HERO -->
   <section class="stage">
     <div class="stage-photo">
@@ -192,6 +201,28 @@
           <a class="btn btn-outline" href="events.html" data-en="See our events" data-fr="Voir les événements">See our events</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- JANUARY NOTICES -->
+  <section class="notices">
+    <div class="notices-grid">
+      <article class="notice notice--gold" data-until="2027-01-04T20:30:00+01:00">
+        <p class="notice-date" data-en="Monday 4 January, 8.30 pm" data-fr="Lundi 4 janvier, 20h30">Monday 4 January, 8.30 pm</p>
+        <h2 data-en="Discovery session" data-fr="Séance découverte">Discovery session</h2>
+        <p data-en="Come and sing a first time with the Monday evening group class. All levels are welcome, even if you have never sung in front of anyone." data-fr="Venez chanter une première fois avec le cours collectif du lundi soir. Tous les niveaux sont les bienvenus, même si vous n’avez jamais chanté devant quelqu’un.">Come and sing a first time with the Monday evening group class. All levels are welcome, even if you have never sung in front of anyone.</p>
+        <p class="notice-place" data-en="Shanti Club, Rue des Grottes 28" data-fr="Shanti Club, Rue des Grottes 28">Shanti Club, Rue des Grottes 28</p>
+        <p class="notice-price">CHF 35</p>
+        <a class="btn btn-primary" href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." target="_blank" rel="noopener" data-en="Book on WhatsApp" data-fr="Réserver sur WhatsApp">Book on WhatsApp</a>
+      </article>
+      <article class="notice notice--stage">
+        <p class="notice-date" data-en="Wednesdays, 4 to 5 pm" data-fr="Le mercredi, de 16h à 17h">Wednesdays, 4 to 5 pm</p>
+        <h2 data-en="Musical theatre for children" data-fr="Comédie musicale pour enfants">Musical theatre for children</h2>
+        <p data-en="Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January, with a free trial class." data-fr="Chanter, jouer, bouger ensemble : un cours pour les 6 à 10 ans, ouvert à toutes les écoles. Dès le 13 janvier, et le cours d’essai est gratuit.">Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January, with a free trial class.</p>
+        <p class="notice-place" data-en="École de Chandieu, Geneva" data-fr="École de Chandieu, Genève">École de Chandieu, Geneva</p>
+        <p class="notice-price"><span>CHF 350</span> <small data-en="per semester, early bird price" data-fr="le semestre, tarif early bird">per semester, early bird price</small></p>
+        <a class="btn btn-gold" href="comedie-musicale-enfants-geneve.html" data-en="Discover the class" data-fr="Découvrir le cours">Discover the class</a>
+      </article>
     </div>
   </section>
 
@@ -235,6 +266,14 @@
           </div>
           <p class="course-price" data-en="CHF 190" data-fr="CHF 190">CHF 190</p>
           <a class="text-link" href="classes.html#offer" data-en="Join in" data-fr="S’inscrire">Join in</a>
+        </li>
+        <li class="course-row">
+          <div>
+            <h3 data-en="Musical theatre for children" data-fr="Comédie musicale pour enfants">Musical theatre for children</h3>
+            <p data-en="Ages 6 to 10, Wednesdays at 4 pm, at École de Chandieu." data-fr="De 6 à 10 ans, le mercredi à 16h, à l’École de Chandieu.">Ages 6 to 10, Wednesdays at 4 pm, at École de Chandieu.</p>
+          </div>
+          <p class="course-price">CHF 350</p>
+          <a class="text-link" href="comedie-musicale-enfants-geneve.html" data-en="Discover" data-fr="Découvrir">Discover</a>
         </li>
         <li class="course-row">
           <div>
@@ -332,6 +371,7 @@
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Explore" data-fr="Explorer">Explore</p>
         <a href="cours-de-chant-geneve.html" data-en="Singing lessons in Geneva" data-fr="Cours de chant à Genève">Singing lessons in Geneva</a>
+        <a href="comedie-musicale-enfants-geneve.html" data-en="Musical theatre for children" data-fr="Comédie musicale enfants">Musical theatre for children</a>
         <a href="association.html" data-en="About the Association" data-fr="À propos de l'association">About the Association</a>
         <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la compagnie">Meet the Company</a>
         <a href="association.html#statutes" data-en="Statutes" data-fr="Statuts">Statutes</a>
@@ -359,6 +399,6 @@
     </div>
   </footer>
 
-  <script src="../main.js?v=3" defer></script>
+  <script src="../main.js?v=4" defer></script>
 </body>
 </html>

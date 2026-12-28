@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -126,9 +126,12 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Comédie musicale",
-            "description": "Ateliers de comédie musicale (chant, théâtre, mouvement), proposés directement dans les écoles."
-          }
+            "name": "Comédie musicale pour enfants",
+            "description": "Cours de comédie musicale pour les enfants de 6 à 10 ans : le mercredi de 16h à 17h à l'École de Chandieu, Genève.",
+            "url": "https://expressivesinging.ch/comedie-musicale-enfants-geneve.html"
+          },
+          "price": "350",
+          "priceCurrency": "CHF"
         }
       ]
     }
@@ -197,6 +200,12 @@
       <a class="lang-btn" id="langBtn" href="en/gala-de-noel.html" hreflang="en" title="English version" data-en="EN" data-fr="FR" data-en-href="../gala-de-noel.html" data-en-hreflang="fr" data-en-title="Version française">FR</a>
     </div>
   </nav>
+
+  <!-- ANNOUNCEMENT: hides itself after data-until (main.js) -->
+  <aside class="strip" data-until="2027-01-04T20:30:00+01:00" aria-label="Annonce" data-en-aria-label="Announcement">
+    <p><strong data-en="Monday 4 January, 8.30 pm" data-fr="Lundi 4 janvier, 20h30">Lundi 4 janvier, 20h30</strong> <span data-en="Discovery session of the group class, CHF 35" data-fr="Séance découverte du cours collectif, CHF 35">Séance découverte du cours collectif, CHF 35</span></p>
+    <a href="https://wa.me/41762664415?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20la%20s%C3%A9ance%20d%C3%A9couverte%20du%20lundi%204%20janvier." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." target="_blank" rel="noopener" data-en="Book my place" data-fr="Réserver ma place">Réserver ma place</a>
+  </aside>
 
   <div class="page-hero">
     <div class="page-hero-bg" style="background-image: url('images/gala-2026/gala-noel-rideau-rouge.jpg'); background-position: center 80%"></div>
@@ -302,6 +311,7 @@
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Explore" data-fr="Explorer">Explorer</p>
         <a href="cours-de-chant-geneve.html" data-en="Singing lessons in Geneva" data-fr="Cours de chant à Genève">Cours de chant à Genève</a>
+        <a href="comedie-musicale-enfants-geneve.html" data-en="Musical theatre for children" data-fr="Comédie musicale enfants">Comédie musicale enfants</a>
         <a href="association.html" data-en="About the Association" data-fr="À propos de l'association">À propos de l'association</a>
         <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la compagnie">Découvrir la compagnie</a>
         <a href="association.html#statutes" data-en="Statutes" data-fr="Statuts">Statuts</a>
@@ -329,6 +339,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=3" defer></script>
+  <script src="main.js?v=4" defer></script>
 </body>
 </html>

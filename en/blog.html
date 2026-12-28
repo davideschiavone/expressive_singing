@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../style.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,7 +73,7 @@
       "fr",
       "en"
     ],
-    "priceRange": "CHF 70–190",
+    "priceRange": "CHF 35–350",
     "currenciesAccepted": "CHF",
     "paymentAccepted": "TWINT, carte de crédit, virement bancaire, espèces",
     "foundingDate": "2024",
@@ -127,9 +127,12 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Comédie musicale",
-            "description": "Ateliers de comédie musicale (chant, théâtre, mouvement), proposés directement dans les écoles."
-          }
+            "name": "Comédie musicale pour enfants",
+            "description": "Cours de comédie musicale pour les enfants de 6 à 10 ans : le mercredi de 16h à 17h à l'École de Chandieu, Genève.",
+            "url": "https://expressivesinging.ch/comedie-musicale-enfants-geneve.html"
+          },
+          "price": "350",
+          "priceCurrency": "CHF"
         }
       ]
     }
@@ -274,6 +277,12 @@
     </div>
   </nav>
 
+  <!-- ANNOUNCEMENT: hides itself after data-until (main.js) -->
+  <aside class="strip" data-until="2027-01-04T20:30:00+01:00" aria-label="Announcement" data-en-aria-label="Announcement">
+    <p><strong data-en="Monday 4 January, 8.30 pm" data-fr="Lundi 4 janvier, 20h30">Monday 4 January, 8.30 pm</strong> <span data-en="Discovery session of the group class, CHF 35" data-fr="Séance découverte du cours collectif, CHF 35">Discovery session of the group class, CHF 35</span></p>
+    <a href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." target="_blank" rel="noopener" data-en="Book my place" data-fr="Réserver ma place">Book my place</a>
+  </aside>
+
   <div class="page-hero">
     <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1600&q=75&auto=format&fit=crop')"></div>
     <div class="page-hero-content">
@@ -381,6 +390,7 @@
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Explore" data-fr="Explorer">Explore</p>
         <a href="cours-de-chant-geneve.html" data-en="Singing lessons in Geneva" data-fr="Cours de chant à Genève">Singing lessons in Geneva</a>
+        <a href="comedie-musicale-enfants-geneve.html" data-en="Musical theatre for children" data-fr="Comédie musicale enfants">Musical theatre for children</a>
         <a href="association.html" data-en="About the Association" data-fr="À propos de l'association">About the Association</a>
         <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la compagnie">Meet the Company</a>
         <a href="association.html#statutes" data-en="Statutes" data-fr="Statuts">Statutes</a>
@@ -407,6 +417,6 @@
       <p data-en="Stage photos: ©flow_scenes" data-fr="Photos de scène : ©flow_scenes">Stage photos: ©flow_scenes</p>
     </div>
   </footer>
-  <script src="../main.js?v=3" defer></script>
+  <script src="../main.js?v=4" defer></script>
 </body>
 </html>

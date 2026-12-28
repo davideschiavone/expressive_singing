@@ -149,8 +149,17 @@ function initLoopVideos() {
   });
 }
 
+// ---- DATED NOTICES ----
+// Elements with data-until="<ISO date>" disappear once that moment has passed.
+function initDatedNotices() {
+  document.querySelectorAll('[data-until]').forEach(el => {
+    if (Date.now() > Date.parse(el.dataset.until)) el.hidden = true;
+  });
+}
+
 // ---- INIT ALL ----
 document.addEventListener('DOMContentLoaded', () => {
+  initDatedNotices();
   initNav();
   initHamburger();
   initFadeIn();

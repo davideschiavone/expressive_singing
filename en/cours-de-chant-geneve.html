@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="../style.css?v=10">
+  <link rel="stylesheet" href="../style.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,7 +71,7 @@
       "fr",
       "en"
     ],
-    "priceRange": "CHF 70–190",
+    "priceRange": "CHF 35–350",
     "currenciesAccepted": "CHF",
     "paymentAccepted": "TWINT, carte de crédit, virement bancaire, espèces",
     "foundingDate": "2024",
@@ -125,9 +125,12 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Comédie musicale",
-            "description": "Ateliers de comédie musicale (chant, théâtre, mouvement), proposés directement dans les écoles."
-          }
+            "name": "Comédie musicale pour enfants",
+            "description": "Cours de comédie musicale pour les enfants de 6 à 10 ans : le mercredi de 16h à 17h à l'École de Chandieu, Genève.",
+            "url": "https://expressivesinging.ch/comedie-musicale-enfants-geneve.html"
+          },
+          "price": "350",
+          "priceCurrency": "CHF"
         }
       ]
     }
@@ -176,7 +179,7 @@
         "name": "Do you offer singing lessons for children?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, as singing and musical theatre workshops held directly in schools. Schools, teachers and parent associations can contact us to build a project together."
+          "text": "Yes. On Wednesdays from 4 to 5 pm, children aged 6 to 10 take part in a musical theatre class at École de Chandieu, open to every school. We also run singing workshops directly in schools, on request."
         }
       },
       {
@@ -224,6 +227,12 @@
       <a class="lang-btn" id="langBtn" href="../cours-de-chant-geneve.html" hreflang="fr" title="Version française" data-en="EN" data-fr="FR" data-en-href="../cours-de-chant-geneve.html" data-en-hreflang="fr" data-en-title="Version française">EN</a>
     </div>
   </nav>
+
+  <!-- ANNOUNCEMENT: hides itself after data-until (main.js) -->
+  <aside class="strip" data-until="2027-01-04T20:30:00+01:00" aria-label="Announcement" data-en-aria-label="Announcement">
+    <p><strong data-en="Monday 4 January, 8.30 pm" data-fr="Lundi 4 janvier, 20h30">Monday 4 January, 8.30 pm</strong> <span data-en="Discovery session of the group class, CHF 35" data-fr="Séance découverte du cours collectif, CHF 35">Discovery session of the group class, CHF 35</span></p>
+    <a href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%204%20January." target="_blank" rel="noopener" data-en="Book my place" data-fr="Réserver ma place">Book my place</a>
+  </aside>
 
   <div class="page-hero">
     <div class="page-hero-bg" style="background-image: url('../images/soundtrack/soundtrack-finding-home-valises.jpg'); background-position: center 0%"></div>
@@ -309,16 +318,16 @@
       <div class="class-card">
         <div class="class-card-header">
           <h3 data-en="Musical theatre" data-fr="Comédie musicale">Musical theatre</h3>
-          <p class="class-card-tag" data-en="Singing, acting and movement together on stage, in schools." data-fr="Chant, théâtre et mouvement réunis sur scène, en milieu scolaire.">Singing, acting and movement together on stage, in schools.</p>
+          <p class="class-card-tag" data-en="Singing, acting and movement for ages 6 to 10, open to every school." data-fr="Chant, théâtre et mouvement pour les 6 à 10 ans, ouvert à toutes les écoles.">Singing, acting and movement for ages 6 to 10, open to every school.</p>
         </div>
         <div class="class-card-body">
           <ul class="class-facts">
-            <li><span class="fact-k" data-en="When" data-fr="Quand">When</span><span class="fact-v" data-en="Depending on the project" data-fr="Selon le projet">Depending on the project</span></li>
-            <li><span class="fact-k" data-en="Where" data-fr="Où">Where</span><span class="fact-v" data-en="In schools" data-fr="Dans les écoles">In schools</span></li>
-            <li><span class="fact-k" data-en="Format" data-fr="Format">Format</span><span class="fact-v" data-en="Tailor-made" data-fr="Sur mesure">Tailor-made</span></li>
+            <li><span class="fact-k" data-en="When" data-fr="Quand">When</span><span class="fact-v" data-en="Wednesdays, 16:00" data-fr="Mercredis, 16h">Wednesdays, 16:00</span></li>
+            <li><span class="fact-k" data-en="Where" data-fr="Où">Where</span><span class="fact-v" data-en="École de Chandieu" data-fr="École de Chandieu">École de Chandieu</span></li>
+            <li><span class="fact-k" data-en="Format" data-fr="Format">Format</span><span class="fact-v" data-en="60 min" data-fr="60 min">60 min</span></li>
           </ul>
-          <div class="class-price"><span class="class-price-amount" data-en="On request" data-fr="Sur devis">On request</span><span class="class-price-sub" data-en="for schools and institutions" data-fr="pour écoles et institutions">for schools and institutions</span></div>
-          <a href="contact.html" class="btn btn-primary" data-en="Request a quote" data-fr="Demander un devis">Request a quote</a>
+          <div class="class-price"><span class="class-price-amount">CHF 350</span><span class="class-price-sub" data-en="/ semester, early bird" data-fr="/ semestre, early bird">/ semester, early bird</span></div>
+          <a href="comedie-musicale-enfants-geneve.html" class="btn btn-primary" data-en="Discover" data-fr="Découvrir">Discover</a>
         </div>
       </div>
     </div>
@@ -393,7 +402,7 @@
       </details>
       <details class="faq-item">
         <summary data-en="Do you offer singing lessons for children?" data-fr="Proposez-vous des cours de chant pour enfants ?">Do you offer singing lessons for children?</summary>
-        <p data-en="Yes, as singing and musical theatre workshops held directly in schools. Schools, teachers and parent associations can contact us to build a project together." data-fr="Oui, sous forme d'ateliers de chant et de comédie musicale proposés directement dans les écoles. Écoles, enseignant·es et associations de parents peuvent nous contacter pour construire un projet ensemble.">Yes, as singing and musical theatre workshops held directly in schools. Schools, teachers and parent associations can contact us to build a project together.</p>
+        <p data-en="Yes. On Wednesdays from 4 to 5 pm, children aged 6 to 10 take part in a musical theatre class at École de Chandieu, open to every school. We also run singing workshops directly in schools, on request." data-fr="Oui. Le mercredi de 16h à 17h, les enfants de 6 à 10 ans suivent un cours de comédie musicale à l'École de Chandieu, ouvert à toutes les écoles. Nous proposons aussi des ateliers de chant directement dans les écoles, sur demande.">Yes. On Wednesdays from 4 to 5 pm, children aged 6 to 10 take part in a musical theatre class at École de Chandieu, open to every school. We also run singing workshops directly in schools, on request.</p>
       </details>
       <details class="faq-item">
         <summary data-en="What are the opening hours?" data-fr="Quels sont les horaires ?">What are the opening hours?</summary>
@@ -438,6 +447,7 @@
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Explore" data-fr="Explorer">Explore</p>
         <a href="cours-de-chant-geneve.html" data-en="Singing lessons in Geneva" data-fr="Cours de chant à Genève">Singing lessons in Geneva</a>
+        <a href="comedie-musicale-enfants-geneve.html" data-en="Musical theatre for children" data-fr="Comédie musicale enfants">Musical theatre for children</a>
         <a href="association.html" data-en="About the Association" data-fr="À propos de l'association">About the Association</a>
         <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la compagnie">Meet the Company</a>
         <a href="association.html#statutes" data-en="Statutes" data-fr="Statuts">Statutes</a>
@@ -465,6 +475,6 @@
     </div>
   </footer>
 
-  <script src="../main.js?v=3" defer></script>
+  <script src="../main.js?v=4" defer></script>
 </body>
 </html>
