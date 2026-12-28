@@ -1459,3 +1459,32 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .kids-wall { grid-template-columns: 1fr 1fr; }
   .kids-wall img:first-child { grid-column: 1 / -1; }
 }
+
+/* ---- PACKS & SUBSCRIPTIONS (classes) ---- */
+.formulas-group { font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; color: var(--forest); margin: 48px 0 6px; }
+.formulas { list-style: none; border-top: 1px solid var(--forest); }
+.formula { display: grid; grid-template-columns: 1fr 240px 130px; gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.formula h4 { font-size: 1.2rem; color: var(--charcoal); }
+.formula-text p { color: var(--muted); max-width: 34em; }
+.formula-price span { display: block; font-family: var(--font-display); font-size: 1.6rem; line-height: 1.2; color: var(--forest); }
+.formula-price small { font-size: 0.95rem; color: var(--muted); }
+.formula .btn { min-height: 48px; display: flex; align-items: center; justify-content: center; color: var(--forest); border-color: var(--forest); }
+.formula .btn:hover { background: var(--forest); color: var(--white); }
+.formulas-rules { margin-top: 32px; max-width: 44em; color: var(--muted); }
+.formulas-rules p + p { margin-top: 10px; }
+
+/* ---- BOOKING CHOICES (Cal.com) ---- */
+.cal-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
+.cal-choice { display: block; padding: 22px 24px; border: 1px solid var(--line); background: var(--white); color: var(--charcoal); }
+.cal-choice:hover { border-color: var(--forest); }
+.cal-choice strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--forest); }
+.cal-choice span { color: var(--muted); }
+.cal-choice[aria-current] { background: var(--forest); border-color: var(--forest); }
+.cal-choice[aria-current] strong, .cal-choice[aria-current] span { color: var(--white); }
+.booking-calendar { margin-top: 28px; min-height: 620px; }
+@media (max-width: 700px) {
+  .formula { grid-template-columns: 1fr auto; gap: 14px 18px; }
+  .formula-text { grid-column: 1 / -1; }
+  .cal-choices { grid-template-columns: 1fr; gap: 10px; }
+}
+#book, #formules { scroll-margin-top: 24px; }
