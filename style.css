@@ -1451,6 +1451,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .notice-price small { font-family: var(--font-body); font-size: 1rem; }
 .two-col--top { align-items: start; }
 
-/* Children's class: photographs side by side */
-.kids-wall { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 860px; }
-.kids-wall img { display: block; width: 100%; height: auto; object-fit: cover; aspect-ratio: 4 / 5; }
+/* Children's class: photographs, equal heights side by side */
+.kids-wall { display: grid; grid-template-columns: 1.5fr 0.8fr 0.8fr; gap: 8px; }
+.kids-wall img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 5; }
+.kids-wall img:first-child { aspect-ratio: 3 / 2; }
+@media (max-width: 700px) {
+  .kids-wall { grid-template-columns: 1fr 1fr; }
+  .kids-wall img:first-child { grid-column: 1 / -1; }
+}
