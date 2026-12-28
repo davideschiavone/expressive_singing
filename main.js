@@ -128,6 +128,27 @@ function initContactForm() {
   });
 }
 
+// ---- LOOPING VIDEO (silent, plays only while visible) ----
+function initLoopVideos() {
+  document.querySelectorAll('.loop-video').forEach(box => {
+    const video = box.querySelector('video');
+    const button = box.querySelector('.loop-video-toggle');
+    let wanted = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let visible = false;
+    const sync = () => {
+      if (wanted && visible) video.play().catch(() => {});
+      else video.pause();
+    };
+    video.addEventListener('play', () => box.classList.add('is-playing'));
+    video.addEventListener('pause', () => box.classList.remove('is-playing'));
+    button.addEventListener('click', () => { wanted = video.paused; sync(); });
+    new IntersectionObserver(entries => {
+      visible = entries[entries.length - 1].isIntersecting;
+      sync();
+    }, { threshold: 0.25 }).observe(video);
+  });
+}
+
 // ---- INIT ALL ----
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
@@ -135,4 +156,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initFadeIn();
   initActiveNav();
   initContactForm();
+  initLoopVideos();
 });

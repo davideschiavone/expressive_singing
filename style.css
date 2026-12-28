@@ -1415,3 +1415,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .sw-half { grid-column: 1 / -1; }
   .show-wall-grid { grid-auto-flow: dense; }
 }
+
+/* LOOPING VIDEO */
+.loop-video { position: relative; }
+.loop-video video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.loop-video-toggle { position: absolute; right: 12px; bottom: 12px; min-height: 40px; padding: 8px 16px; border: 0; background: rgba(247, 244, 239, 0.9); color: var(--forest); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.loop-video-toggle:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
+.loop-video .when-playing, .loop-video.is-playing .when-paused { display: none; }
+.loop-video.is-playing .when-playing { display: inline; }

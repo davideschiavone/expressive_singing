@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -221,7 +221,12 @@
         <p data-en="Through workshops, community gatherings and educational programmes, we create safe, joyful spaces where voices are freed, stories are shared, and personal transformation becomes possible." data-fr="À travers des ateliers, des rassemblements communautaires et des programmes éducatifs, nous créons des espaces sûrs et joyeux où les voix se libèrent, les histoires se partagent et la transformation personnelle devient possible.">À travers des ateliers, des rassemblements communautaires et des programmes éducatifs, nous créons des espaces sûrs et joyeux où les voix se libèrent, les histoires se partagent et la transformation personnelle devient possible.</p>
       </div>
       <div class="two-col-img">
-        <img src="images/masterclass/masterclass-en-cercle.jpg" alt="Les participant·es d’une masterclass debout, en cercle autour de la professeure" data-alt-en="Masterclass participants standing in a circle around the teacher" data-alt-fr="Les participant·es d’une masterclass debout, en cercle autour de la professeure" width="720" height="1280" loading="lazy">
+        <div class="loop-video">
+          <video poster="images/association-moments-poster.jpg?v=3" width="720" height="900" muted loop playsinline preload="none" aria-label="Le Gala de Noël en vidéo : le chœur gospel, une chanteuse en velours rouge et des enfants, de dos, qui regardent la scène" data-en-aria-label="The Christmas Gala on video: the gospel choir, a singer in red velvet and children, seen from behind, watching the stage">
+            <source src="videos/association-moments.mp4?v=3" type="video/mp4">
+          </video>
+          <button type="button" class="loop-video-toggle"><span class="when-paused" data-en="Play" data-fr="Lecture">Lecture</span><span class="when-playing" data-en="Pause" data-fr="Pause">Pause</span></button>
+        </div>
       </div>
     </div>
 
@@ -397,6 +402,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2" defer></script>
+  <script src="main.js?v=3" defer></script>
 </body>
 </html>
