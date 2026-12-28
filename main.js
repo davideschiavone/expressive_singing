@@ -157,6 +157,14 @@ function initDatedNotices() {
   });
 }
 
+// ---- REVIEWS STILL TO FILL IN ----
+// Empty review cards wait in a <template>: visible on localhost, never online.
+function initReviewDrafts() {
+  const draft = document.getElementById('reviewsTodo');
+  if (!draft || !['localhost', '127.0.0.1'].includes(location.hostname)) return;
+  document.querySelector('.reviews-grid').append(draft.content.cloneNode(true));
+}
+
 // ---- INIT ALL ----
 document.addEventListener('DOMContentLoaded', () => {
   initDatedNotices();
@@ -166,4 +174,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initActiveNav();
   initContactForm();
   initLoopVideos();
+  initReviewDrafts();
 });

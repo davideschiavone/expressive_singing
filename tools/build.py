@@ -230,6 +230,7 @@ def write_sitemap(sources):
         if re.search(r'<meta name="robots" content="[^"]*noindex', text):
             continue
         has_en = 'hreflang="en"' in text
+        it = re.search(r'hreflang="it" href="([^"]+)"', text[:text.find('</head>')])
         mod = lastmod(path)
         for lang in (['fr', 'en'] if has_en else ['fr']):
             lines.append('  <url>')
@@ -238,7 +239,17 @@ def write_sitemap(sources):
             if has_en:
                 for alt in ('fr', 'en'):
                     lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (alt, url_for(path.name, alt)))
+                if it:
+                    lines.append('    <xhtml:link rel="alternate" hreflang="it" href="%s"/>' % it.group(1))
                 lines.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % url_for(path.name, 'fr'))
+            lines.append('  </url>')
+        if it:                                 # hand-written page in it/
+            lines.append('  <url>')
+            lines.append('    <loc>%s</loc>' % it.group(1))
+            lines.append('    <lastmod>%s</lastmod>' % lastmod(ROOT / it.group(1)[len(BASE):]))
+            for lang, href in (('fr', url_for(path.name, 'fr')), ('en', url_for(path.name, 'en')),
+                               ('it', it.group(1)), ('x-default', url_for(path.name, 'fr'))):
+                lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (lang, href))
             lines.append('  </url>')
     lines.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(lines) + '\n', encoding='utf-8')

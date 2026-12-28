@@ -1488,3 +1488,25 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .cal-choices { grid-template-columns: 1fr; gap: 10px; }
 }
 #book, #formules { scroll-margin-top: 24px; }
+
+/* ---- HOME: audience line, reviews, about ---- */
+.course-row div .course-for { color: var(--charcoal); font-weight: 500; margin-bottom: 4px; }
+.reviews { background: var(--white); }
+.reviews-inner { max-width: var(--max-w); margin: 0 auto; }
+.reviews .section-title { margin-bottom: 28px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px clamp(28px, 4vw, 56px); margin-bottom: 36px; }
+.reviews-grid:empty { display: none; }
+.review { border-top: 1px solid var(--forest); padding-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.review-stars { color: var(--gold); font-size: 1.2rem; letter-spacing: 0.12em; }
+.review blockquote { font-size: 1.08rem; line-height: 1.6; }
+.review figcaption { margin-top: auto; color: var(--muted); }
+.review figcaption strong { color: var(--forest); font-weight: 600; }
+.reviews-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.reviews .btn-outline { color: var(--forest); border-color: var(--forest); min-height: 52px; display: inline-flex; align-items: center; }
+.reviews .btn-outline:hover { background: var(--forest); color: var(--white); }
+.gala-wall-join { display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between; align-items: center; padding: 28px clamp(20px, 5vw, 60px) 0; }
+.gala-wall-join p { max-width: 34em; font-size: 1.1rem; color: rgba(255,255,255,0.86); }
+.houses > .section-title { max-width: var(--max-w); margin: 0 auto 32px; }
+.houses-grid h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.8rem); color: var(--forest); line-height: 1.15; }
+@media (max-width: 680px) { .reviews-grid { grid-template-columns: 1fr; } }
+@media (min-width: 1041px) { .classes-grid--3 { grid-template-columns: repeat(3, 1fr); } }
