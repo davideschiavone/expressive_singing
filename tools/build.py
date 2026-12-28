@@ -226,6 +226,8 @@ def write_sitemap(sources):
     order = ['index.html', 'cours-de-chant-geneve.html', 'classes.html', 'contact.html']
     sources = sorted(sources, key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for path in sources:
+        if re.match(r'google[0-9a-f]+\.html$', path.name):
+            continue                           # Search Console ownership file
         text = path.read_text(encoding='utf-8')
         if re.search(r'<meta name="robots" content="[^"]*noindex', text):
             continue
