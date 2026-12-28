@@ -1423,3 +1423,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .loop-video-toggle:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
 .loop-video .when-playing, .loop-video.is-playing .when-paused { display: none; }
 .loop-video.is-playing .when-playing { display: inline; }
+
+/* Wide opening photo in a past event gallery */
+.past-gallery .past-gallery-lead { column-span: all; }
+.past-gallery-lead img { display: block; height: auto; }
