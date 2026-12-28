@@ -158,10 +158,10 @@ function initDatedNotices() {
 }
 
 // ---- REVIEWS STILL TO FILL IN ----
-// Empty review cards wait in a <template>: visible on localhost, never online.
+// Empty review cards wait in a <template>: visible at localhost/?avis, never online.
 function initReviewDrafts() {
   const draft = document.getElementById('reviewsTodo');
-  if (!draft || !['localhost', '127.0.0.1'].includes(location.hostname)) return;
+  if (!draft || location.hostname !== 'localhost' || !location.search.includes('avis')) return;
   document.querySelector('.reviews-grid').append(draft.content.cloneNode(true));
 }
 

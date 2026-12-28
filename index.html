@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -287,13 +287,25 @@
 
   <!-- REVIEWS
        The four cards live in a <template>, so nobody sees them online while they
-       are empty (main.js shows them on localhost only). Once a card holds a real
+       are empty (main.js shows them at localhost/?avis only). Once a card holds a real
        review, move it from the <template> to the .reviews-grid just above it.
        No Review/AggregateRating JSON-LD: Google ignores a business's own markup
        about itself. -->
   <section class="reviews" id="avis">
     <div class="reviews-inner">
       <h2 class="section-title" data-en="What our students say" data-fr="Ce que disent nos élèves">Ce que disent nos élèves</h2>
+      <div class="reviews-summary">
+        <div>
+          <p class="review-stars" role="img" aria-label="5 étoiles sur 5" data-en-aria-label="5 out of 5 stars">★★★★★</p>
+          <p class="reviews-score" data-en="5 out of 5" data-fr="5 sur 5">5 sur 5</p>
+          <p class="reviews-count" data-en="33 reviews on Superprof, December 2026" data-fr="33 avis sur Superprof, décembre 2026">33 avis sur Superprof, décembre 2026</p>
+        </div>
+        <figure>
+          <blockquote><p data-en="“She put me at ease and gave me confidence from the very first lesson.”" data-fr="« Elle m’a mise à l’aise et en confiance dès le premier cours. »">« Elle m’a mise à l’aise et en confiance dès le premier cours. »</p></blockquote>
+          <figcaption><strong>Luxi</strong>, <span data-en="Superprof review, translated from French" data-fr="avis Superprof">avis Superprof</span></figcaption>
+          <p data-en="What our students often mention: attentive listening, kindness, clear explanations and a method that adapts to every voice." data-fr="Ce que nos élèves évoquent souvent : l’écoute, la bienveillance, des explications claires et une méthode qui s’adapte à chaque voix.">Ce que nos élèves évoquent souvent : l’écoute, la bienveillance, des explications claires et une méthode qui s’adapte à chaque voix.</p>
+        </figure>
+      </div>
       <div class="reviews-grid"></div>
       <template id="reviewsTodo">
           <figure class="review">
@@ -451,6 +463,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=5" defer></script>
+  <script src="main.js?v=6" defer></script>
 </body>
 </html>
