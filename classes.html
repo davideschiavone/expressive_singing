@@ -411,7 +411,7 @@
             <li><span class="fact-k" data-en="Format" data-fr="Format">Format</span><span class="fact-v" data-en="Block of 4 Mondays" data-fr="Bloc de 4 lundis">Bloc de 4 lundis</span></li>
           </ul>
           <div class="class-price"><span class="class-price-amount">CHF 190</span><span class="class-price-sub" data-en="/ 4 Mondays" data-fr="/ 4 lundis">/ 4 lundis</span></div>
-          <a href="https://cal.com/imane-el-baladi-0ykwbc/cours-collectif" data-cal="cours-collectif" class="btn btn-primary" data-en="Book &amp; Pay" data-fr="Réserver et payer">Réserver et payer</a>
+          <a href="https://cal.com/imane-el-baladi-0ykwbc/cours-collectif?month=2027-02" data-cal="cours-collectif" class="btn btn-primary" data-en="Book &amp; Pay" data-fr="Réserver et payer">Réserver et payer</a>
         </div>
       </div>
 
@@ -572,7 +572,7 @@
         <strong data-en="Private session" data-fr="Séance privée">Séance privée</strong>
         <span data-en="60 min, CHF 70, in person or online" data-fr="60 min, CHF 70, sur place ou en ligne">60 min, CHF 70, sur place ou en ligne</span>
       </a>
-      <a class="cal-choice" href="https://cal.com/imane-el-baladi-0ykwbc/cours-collectif" data-cal="cours-collectif">
+      <a class="cal-choice" href="https://cal.com/imane-el-baladi-0ykwbc/cours-collectif?month=2027-02" data-cal="cours-collectif">
         <strong data-en="Group class" data-fr="Cours collectif">Cours collectif</strong>
         <span data-en="4 Mondays, CHF 190" data-fr="4 lundis, CHF 190">4 lundis, CHF 190</span>
       </a>
@@ -674,10 +674,13 @@
             box.hidden = false;
             box.innerHTML = '<div></div>';
             if (!window.Cal.ns || !window.Cal.ns[slug]) window.Cal('init', slug, { origin: 'https://app.cal.com' });
+            var config = { layout: 'month_view', theme: 'light' };
+            // The first group block starts in February 2027: open the calendar there.
+            if (slug === 'cours-collectif' && Date.now() < Date.parse('2027-02-01')) config.month = '2027-02';
             window.Cal.ns[slug]('inline', {
               elementOrSelector: box.firstChild,
               calLink: 'imane-el-baladi-0ykwbc/' + slug,
-              config: { layout: 'month_view', theme: 'light' }
+              config: config
             });
             window.Cal.ns[slug]('ui', { theme: 'light', cssVarsPerTheme: { light: { 'cal-brand': '#1e3a2f' } } });
           }
