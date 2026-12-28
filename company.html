@@ -22,9 +22,9 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
+  <link rel="stylesheet" href="style.css?v=6">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -174,6 +174,7 @@
   <nav class="nav" id="mainNav">
     <a href="index.html" class="nav-logo">
       <img src="images/logo-nav.png" width="43" height="48" alt="Expressive Singing – accueil" data-alt-en="Expressive Singing – home" data-alt-fr="Expressive Singing – accueil">
+      <span class="nav-logo-text">Expressive Singing</span>
     </a>
     <button class="nav-hamburger" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="nav-links" id="navLinks">
@@ -187,10 +188,9 @@
   </nav>
 
   <div class="page-hero">
-    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1600&q=75&auto=format&fit=crop')"></div>
-    <div class="page-hero-overlay"></div>
+    <div class="page-hero-bg" style="background-image: url('images/soundtrack/soundtrack-finding-home-troupe.jpg'); background-position: center 24%"></div>
     <div class="page-hero-content">
-      <p class="section-eyebrow" style="color:var(--gold-lt)" data-en="Meet our artists" data-fr="Rencontrez nos artistes">Rencontrez nos artistes</p>
+      <p class="section-eyebrow" data-en="Meet our artists" data-fr="Rencontrez nos artistes">Rencontrez nos artistes</p>
       <h1 data-en="Expressive Singing Company" data-fr="Compagnie Expressive Singing">Compagnie Expressive Singing</h1>
       <p data-en="Artists who bring together emotion, storytelling and the transformative power of the human voice." data-fr="Des artistes qui réunissent l'émotion, le récit et le pouvoir transformateur de la voix humaine.">Des artistes qui réunissent l'émotion, le récit et le pouvoir transformateur de la voix humaine.</p>
     </div>
@@ -200,7 +200,7 @@
   <section class="content-section">
     <div class="two-col fade-in">
       <div class="two-col-text">
-        <h2 data-en="Our Story" data-fr="Notre Histoire">Notre Histoire</h2>
+        <h2 data-en="Our Story" data-fr="Notre histoire">Notre histoire</h2>
         <p data-en="Born from a profound belief in the voice as an instrument of transformation, the Expressive Singing Company brings together artists who refuse to separate their soul from technique and skill. We create performances that speak to the human condition." data-fr="Née d'une profonde conviction que la voix est un instrument de transformation, la Compagnie Expressive Singing réunit des artistes qui refusent de séparer leur âme de la technique et du savoir-faire. Nous créons des spectacles qui parlent à la condition humaine.">Née d'une profonde conviction que la voix est un instrument de transformation, la Compagnie Expressive Singing réunit des artistes qui refusent de séparer leur âme de la technique et du savoir-faire. Nous créons des spectacles qui parlent à la condition humaine.</p>
         <p data-en="Our work spans contemporary music, interdisciplinary performance and educational concerts. We are based in Geneva, and are available to perform across Switzerland and internationally." data-fr="Notre travail couvre la musique contemporaine, la performance interdisciplinaire et les concerts éducatifs. Nous sommes basés à Genève, et disponibles pour nous produire dans toute la Suisse et à l'international.">Notre travail couvre la musique contemporaine, la performance interdisciplinaire et les concerts éducatifs. Nous sommes basés à Genève, et disponibles pour nous produire dans toute la Suisse et à l'international.</p>
       </div>
@@ -216,7 +216,7 @@
     <h2 class="section-title" data-en="Soundtrack – Finding Home" data-fr="Soundtrack – Finding Home">Soundtrack – Finding Home</h2>
     <div class="two-col">
       <div class="two-col-img">
-        <img src="images/soundtrack.jpeg" alt="Affiche du spectacle Soundtrack – Finding Home : une silhouette tenant une valise" style="border-radius:12px; width:100%; height:auto; aspect-ratio:auto; object-fit:contain;" loading="lazy" data-alt-en="Poster for the show Soundtrack – Finding Home: a silhouette holding a suitcase" data-alt-fr="Affiche du spectacle Soundtrack – Finding Home : une silhouette tenant une valise" width="900" height="984">
+        <img src="images/soundtrack.jpeg" alt="Affiche du spectacle Soundtrack – Finding Home : une silhouette tenant une valise" style="width:100%; height:auto; aspect-ratio:auto; object-fit:contain;" loading="lazy" data-alt-en="Poster for the show Soundtrack – Finding Home: a silhouette holding a suitcase" data-alt-fr="Affiche du spectacle Soundtrack – Finding Home : une silhouette tenant une valise" width="900" height="984">
       </div>
       <div class="two-col-text">
         <p style="margin-bottom:20px;" data-en="What does it take to belong?" data-fr="Que faut-il pour appartenir ?">Que faut-il pour appartenir ?</p>
@@ -234,7 +234,7 @@
 
   <!-- WHO WE ARE -->
   <section id="team" class="content-section fade-in">
-    <h2 class="section-title" data-en="Who We Are" data-fr="Qui Nous Sommes">Qui Nous Sommes</h2>
+    <h2 class="section-title" data-en="Who We Are" data-fr="Qui nous sommes">Qui nous sommes</h2>
     <div class="who-we-are-text">
       <p data-en="The Expressive Singing Company is not a list of names, it is a family of voices. We all come from different worlds: teachers and performers, beginners and lifelong singers, people shaped by different cultures, languages and professions. What we share, is a love of singing together, and the feeling of having finally found a place where every voice belongs." data-fr="La Compagnie Expressive Singing n'est pas une liste de noms, c'est une famille de voix. Nous venons tou·te·s de mondes différents : enseignant·e·s et artistes, débutant·e·s et chanteur·se·s de toujours, des personnes façonnées par des cultures, des langues et des métiers différents. Ce que nous partageons, c'est l'amour de chanter ensemble, et le sentiment d'avoir enfin trouvé un lieu où chaque voix a sa place.">La Compagnie Expressive Singing n'est pas une liste de noms, c'est une famille de voix. Nous venons tou·te·s de mondes différents : enseignant·e·s et artistes, débutant·e·s et chanteur·se·s de toujours, des personnes façonnées par des cultures, des langues et des métiers différents. Ce que nous partageons, c'est l'amour de chanter ensemble, et le sentiment d'avoir enfin trouvé un lieu où chaque voix a sa place.</p>
       <p data-en="Here, the free expression and creativity of each person is a right. We welcome diversity, we listen, and we make the practice of singing a tool for confidence, personal growth and genuine connection between people. Around these values, strangers become a community — and a community becomes a family." data-fr="Ici, la libre expression et la créativité de chacun·e sont un droit. Nous accueillons la diversité, nous écoutons, et nous faisons de la pratique du chant un outil de confiance, de développement personnel et de connexion sincère entre les individus. Autour de ces valeurs, des inconnu·e·s deviennent une communauté — et une communauté devient une famille.">Ici, la libre expression et la créativité de chacun·e sont un droit. Nous accueillons la diversité, nous écoutons, et nous faisons de la pratique du chant un outil de confiance, de développement personnel et de connexion sincère entre les individus. Autour de ces valeurs, des inconnu·e·s deviennent une communauté — et une communauté devient une famille.</p>
@@ -249,14 +249,14 @@
     </div>
 
     <!-- COMMITTEE -->
-    <h2 class="section-title" style="margin-top:88px;" data-en="The Committee" data-fr="Le Comité">Le Comité</h2>
+    <h2 class="section-title" style="margin-top:88px;" data-en="The Committee" data-fr="Le comité">Le comité</h2>
     <div class="team-grid">
       <div class="profile-card">
         <div class="profile-img-wrap">
-          <img src="images/imane.jpeg" alt="Imane El Baladi, professeure de chant et directrice artistique, en concert" loading="lazy" data-alt-en="Imane El Baladi, singing teacher and artistic director, in concert" data-alt-fr="Imane El Baladi, professeure de chant et directrice artistique, en concert" width="273" height="185">
+          <img src="images/masterclass/masterclass-imane-el-baladi.jpg" alt="Imane El Baladi explique un geste vocal pendant une masterclass" data-alt-en="Imane El Baladi explains a vocal gesture during a masterclass" data-alt-fr="Imane El Baladi explique un geste vocal pendant une masterclass" width="720" height="1280" loading="lazy">
         </div>
         <div class="profile-info">
-          <p class="profile-role" data-en="Founder & Artistic Director" data-fr="Fondatrice & Directrice Artistique">Fondatrice & Directrice Artistique</p>
+          <p class="profile-role" data-en="Founder & Artistic Director" data-fr="Fondatrice et directrice artistique">Fondatrice et directrice artistique</p>
           <h3 class="profile-name">Imane El Baladi</h3>
           <p class="profile-bio" data-en="Singer, vocal coach and creator of Expressive Singing — a unique approach blending voice, emotion, body and imagination. With a background in mediation sciences and a Master in Artistic Vocology, she guides children and adults to explore their voice as a powerful tool for expression and connection." data-fr="Chanteuse, coach vocale et créatrice d'Expressive Singing — une approche unique qui mêle voix, émotion, corps et imagination. Avec une formation en sciences de la médiation et un Master en Vocologie Artistique, elle guide enfants et adultes pour explorer leur voix comme un puissant outil d'expression et de connexion.">Chanteuse, coach vocale et créatrice d'Expressive Singing — une approche unique qui mêle voix, émotion, corps et imagination. Avec une formation en sciences de la médiation et un Master en Vocologie Artistique, elle guide enfants et adultes pour explorer leur voix comme un puissant outil d'expression et de connexion.</p>
         </div>
@@ -266,7 +266,7 @@
           <img src="images/moniah.jpeg" alt="Mouniah El Shikh, membre du comité d'Expressive Singing" loading="lazy" data-alt-en="Mouniah El Shikh, Expressive Singing committee member" data-alt-fr="Mouniah El Shikh, membre du comité d'Expressive Singing" width="562" height="1000">
         </div>
         <div class="profile-info">
-          <p class="profile-role" data-en="Committee Member" data-fr="Membre du Comité">Membre du Comité</p>
+          <p class="profile-role" data-en="Committee Member" data-fr="Membre du comité">Membre du comité</p>
           <h3 class="profile-name">Mouniah El Shikh</h3>
             <p class="profile-bio" data-en="Mouniah was born and raised in Geneva and holds a Master's degree in International Studies. After working in London, she returned to Switzerland, living in Zurich before settling back in Geneva." data-fr="Mouniah est née et a grandi à Genève et est titulaire d'un Master en Études Internationales. Après avoir travaillé à Londres, elle est rentrée en Suisse, vivant à Zurich avant de revenir s’installer à Genève.">Mouniah est née et a grandi à Genève et est titulaire d'un Master en Études Internationales. Après avoir travaillé à Londres, elle est rentrée en Suisse, vivant à Zurich avant de revenir s’installer à Genève.</p>
             <p class="profile-bio" data-en="Alongside her career, she has always enjoyed creativity and learning. Over the years, she explored dance styles such as tango, kizomba, salsa, Bharatanatyam, and theatre. She also loves travelling and playing backgammon or chess." data-fr="Parallèlement à sa carrière, elle a toujours cultivé sa créativité et son goût d’apprendre. Au fil des années, elle a exploré des styles de danse comme le tango, la kizomba, la salsa, le Bharatanatyam et le théâtre. Elle aime aussi voyager et jouer au backgammon ou aux échecs.">Parallèlement à sa carrière, elle a toujours cultivé sa créativité et son goût d’apprendre. Au fil des années, elle a exploré des styles de danse comme le tango, la kizomba, la salsa, le Bharatanatyam et le théâtre. Elle aime aussi voyager et jouer au backgammon ou aux échecs.</p>
@@ -316,19 +316,19 @@
     </script>
     <div class="ig-feed" id="igFeed">
       <a class="ig-tile" href="https://www.instagram.com/expressivesingingassociation/" target="_blank" rel="noopener" aria-label="Expressive Singing on Instagram">
-        <img src="logo.png" alt="Expressive Singing sur Instagram" loading="lazy" data-alt-en="Expressive Singing on Instagram" data-alt-fr="Expressive Singing sur Instagram" width="292" height="325">
+        <img src="images/gala-2026/gala-noel-mains-levees.jpg" alt="Trois chanteuses, les mains en l’air" data-alt-en="Three singers with their hands in the air" data-alt-fr="Trois chanteuses, les mains en l’air" width="933" height="1400" loading="lazy">
         <span class="ig-tile-overlay">@expressivesingingassociation</span>
       </a>
       <a class="ig-tile" href="https://www.instagram.com/expressivesingingassociation/" target="_blank" rel="noopener" aria-label="Expressive Singing on Instagram">
-        <img src="logo.png" alt="Expressive Singing sur Instagram" loading="lazy" data-alt-en="Expressive Singing on Instagram" data-alt-fr="Expressive Singing sur Instagram" width="292" height="325">
+        <img src="images/gala-2026/gala-noel-boa-rouge.jpg" alt="Une chanteuse au boa de plumes rouges dans le tableau cabaret" data-alt-en="A singer wearing a red feather boa in the cabaret scene" data-alt-fr="Une chanteuse au boa de plumes rouges dans le tableau cabaret" width="933" height="1400" loading="lazy">
         <span class="ig-tile-overlay">@expressivesingingassociation</span>
       </a>
       <a class="ig-tile" href="https://www.instagram.com/expressivesingingassociation/" target="_blank" rel="noopener" aria-label="Expressive Singing on Instagram">
-        <img src="logo.png" alt="Expressive Singing sur Instagram" loading="lazy" data-alt-en="Expressive Singing on Instagram" data-alt-fr="Expressive Singing sur Instagram" width="292" height="325">
+        <img src="images/gala-2026/gala-noel-eclat-de-voix.jpg" alt="Une chanteuse, tête renversée en plein chant, entre deux partenaires" data-alt-en="A singer throws her head back in the middle of a song, between two partners" data-alt-fr="Une chanteuse, tête renversée en plein chant, entre deux partenaires" width="933" height="1400" loading="lazy">
         <span class="ig-tile-overlay">@expressivesingingassociation</span>
       </a>
       <a class="ig-tile" href="https://www.instagram.com/expressivesingingassociation/" target="_blank" rel="noopener" aria-label="Expressive Singing on Instagram">
-        <img src="logo.png" alt="Expressive Singing sur Instagram" loading="lazy" data-alt-en="Expressive Singing on Instagram" data-alt-fr="Expressive Singing sur Instagram" width="292" height="325">
+        <img src="images/gala-2026/gala-noel-robe-argentee.jpg" alt="Une interprète souriante en robe argentée" data-alt-en="A smiling performer in a silver dress" data-alt-fr="Une interprète souriante en robe argentée" width="933" height="1400" loading="lazy">
         <span class="ig-tile-overlay">@expressivesingingassociation</span>
       </a>
     </div>
@@ -348,20 +348,20 @@
           <span>1201 Genève</span>
           <a href="tel:+41762664415">+41 76 266 44 15</a>
           <span data-en="Lessons by appointment" data-fr="Cours sur rendez-vous">Cours sur rendez-vous</span>
-          <a class="footer-nap-link" href="https://maps.app.goo.gl/pj3zYJuyVDAbwy99A" target="_blank" rel="noopener" data-en="Get directions →" data-fr="Itinéraire →">Itinéraire →</a>
+          <a class="footer-nap-link" href="https://maps.app.goo.gl/pj3zYJuyVDAbwy99A" target="_blank" rel="noopener" data-en="Get directions" data-fr="Itinéraire">Itinéraire</a>
         </address>
       </div>
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Explore" data-fr="Explorer">Explorer</p>
         <a href="cours-de-chant-geneve.html" data-en="Singing lessons in Geneva" data-fr="Cours de chant à Genève">Cours de chant à Genève</a>
-        <a href="association.html" data-en="About the Association" data-fr="À propos de l'Association">À propos de l'Association</a>
-        <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la Compagnie">Découvrir la Compagnie</a>
+        <a href="association.html" data-en="About the Association" data-fr="À propos de l'association">À propos de l'association</a>
+        <a href="company.html" data-en="Meet the Company" data-fr="Découvrir la compagnie">Découvrir la compagnie</a>
         <a href="association.html#statutes" data-en="Statutes" data-fr="Statuts">Statuts</a>
         <a href="contact.html" data-en="Partnerships" data-fr="Partenariats">Partenariats</a>
       </div>
       <div class="footer-links-group">
         <p class="footer-group-title" data-en="Connect" data-fr="Se connecter">Se connecter</p>
-        <a href="association.html#membership" data-en="Become a Member" data-fr="Devenir Membre">Devenir Membre</a>
+        <a href="association.html#membership" data-en="Become a Member" data-fr="Devenir membre">Devenir membre</a>
         <a href="classes.html" data-en="Classes" data-fr="Cours">Cours</a>
         <a href="events.html" data-en="Events" data-fr="Événements">Événements</a>
         <a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a>
@@ -377,7 +377,7 @@
     <div class="footer-bottom">
       <p data-en="© 2026 Expressive Singing · Geneva, Switzerland" data-fr="© 2026 Expressive Singing · Genève, Suisse">© 2026 Expressive Singing · Genève, Suisse</p>
       <a href="confidentialite.html" data-en="Privacy" data-fr="Confidentialité">Confidentialité</a>
-      <p data-en="Crafted with care for the voice" data-fr="Créé avec soin pour la voix">Créé avec soin pour la voix</p>
+      <p data-en="Stage photos: ©flow_scenes" data-fr="Photos de scène : ©flow_scenes">Photos de scène : ©flow_scenes</p>
     </div>
   </footer>
 
