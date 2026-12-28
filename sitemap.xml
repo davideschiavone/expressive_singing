@@ -86,6 +86,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/company.html"/>
   </url>
   <url>
+    <loc>https://expressivesinging.ch/confidentialite.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expressivesinging.ch/en/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://expressivesinging.ch/en/confidentialite.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expressivesinging.ch/en/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/confidentialite.html"/>
+  </url>
+  <url>
     <loc>https://expressivesinging.ch/events.html</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/events.html"/>
