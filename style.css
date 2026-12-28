@@ -393,7 +393,7 @@ section { padding: clamp(60px, 10vw, 120px) clamp(20px, 5vw, 60px); }
   flex-direction: column;
   transition: transform var(--transition), box-shadow var(--transition);
 }
-.value-card h4 {
+.value-card h3, .value-card h4 {
   font-family: var(--font-display);
   font-size: 1.15rem;
   color: var(--forest);
@@ -1329,7 +1329,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 
 /* Flat lists instead of boxes */
 .value-card, .activity-card { background: none; border-top: 1px solid var(--forest); padding: 20px 0 0; }
-.value-card h4 { min-height: 0; font-size: 1.3rem; }
+.value-card h3, .value-card h3, .value-card h4 { min-height: 0; font-size: 1.3rem; }
 .activity-card h4 { font-size: 1.3rem; }
 .values-grid, .activities-grid { gap: 32px 40px; margin-top: 0; }
 .class-card { border: 1px solid var(--line); background: var(--white); }
