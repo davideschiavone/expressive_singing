@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -157,7 +157,6 @@
       <a href="company.html" class="nav-link" data-en="Company" data-fr="Compagnie">Compagnie</a>
       <a href="classes.html" class="nav-link" data-en="Classes" data-fr="Cours">Cours</a>
       <a href="events.html" class="nav-link" data-en="Events" data-fr="Événements">Événements</a>
-      <a href="blog.html" class="nav-link" data-en="Blog" data-fr="Blog">Blog</a>
       <a href="contact.html" class="nav-link" data-en="Contact" data-fr="Contact">Contact</a>
       <a class="lang-btn" id="langBtn" href="en/contact.html" hreflang="en" title="English version" data-en="EN" data-fr="FR" data-en-href="../contact.html" data-en-hreflang="fr" data-en-title="Version française">FR</a>
     </div>
@@ -259,7 +258,12 @@
               <span data-en="Keep me updated with news, events and workshops" data-fr="Tenez-moi informé(e) des actualités, événements et ateliers">Tenez-moi informé(e) des actualités, événements et ateliers</span>
             </label>
           </div>
-          <button type="submit" class="btn btn-primary" style="width:100%; font-size:1rem; padding:16px;" data-en="Send Message" data-fr="Envoyer le Message">Envoyer le Message</button>
+          <button type="submit" class="btn btn-primary" style="width:100%; font-size:1rem; padding:16px;" data-en="Prepare my email" data-fr="Préparer mon e-mail">Préparer mon e-mail</button>
+          <p class="form-note" data-en="Your email app will open with the message ready: all you have to do is send it." data-fr="Votre messagerie s'ouvrira avec le message déjà prêt : il ne vous restera qu'à l'envoyer.">Votre messagerie s'ouvrira avec le message déjà prêt : il ne vous restera qu'à l'envoyer.</p>
+          <div class="form-status" id="formStatus" role="status" hidden>
+            <p data-en="Your message is not sent yet: please send it from your email app. Nothing opened?" data-fr="Votre message n'est pas encore parti : envoyez-le depuis votre messagerie. Rien ne s'est ouvert ?">Votre message n'est pas encore parti : envoyez-le depuis votre messagerie. Rien ne s'est ouvert ?</p>
+            <a id="formWhatsapp" class="text-link" href="https://wa.me/41762664415" target="_blank" rel="noopener" data-en="Send it on WhatsApp →" data-fr="L'envoyer par WhatsApp →">L'envoyer par WhatsApp →</a>
+          </div>
         </form>
       </div>
     </div>
@@ -298,7 +302,6 @@
         <div class="footer-social-links">
           <a href="https://www.instagram.com/expressivesingingassociation" target="_blank" rel="noopener">Instagram</a>
           <a href="https://maps.app.goo.gl/pj3zYJuyVDAbwy99A" target="_blank" rel="noopener">Google Maps</a>
-          <a href="blog.html" data-en="Blog" data-fr="Blog">Blog</a>
         </div>
       </div>
     </div>
@@ -308,6 +311,6 @@
     </div>
   </footer>
 
-  <script src="main.js" defer></script>
+  <script src="main.js?v=2" defer></script>
 </body>
 </html>

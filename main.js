@@ -98,23 +98,33 @@ function initActiveNav() {
 }
 
 // ---- CONTACT FORM ----
+// The site has no server: the form opens the visitor's email app with the
+// message filled in, and offers WhatsApp as a fallback. It never claims that
+// the message was sent, because the page cannot know.
 function initContactForm() {
   const form = document.getElementById('contactForm');
   if (!form) return;
+  const status = document.getElementById('formStatus');
+  const whatsapp = document.getElementById('formWhatsapp');
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const btn = form.querySelector('[type="submit"]');
-    const original = btn.textContent;
-    btn.textContent = currentLang === 'fr' ? 'Envoyé ✓' : 'Sent ✓';
-    btn.style.background = 'var(--forest)';
-    btn.disabled = true;
-    setTimeout(() => {
-      btn.textContent = original;
-      btn.style.background = '';
-      btn.disabled = false;
-      form.reset();
-    }, 3000);
+    const data = new FormData(form);
+    const field = (name) => String(data.get(name) || '').trim();
+    const select = form.elements.subject;
+    const topic = select.value ? select.options[select.selectedIndex].text : 'Contact';
+    const name = field('firstname') + ' ' + field('lastname');
+    const lines = [field('message'), '', name, field('email')];
+    if (data.has('newsletter')) {
+      lines.push('', currentLang === 'fr' ? 'Newsletter : oui' : 'Newsletter: yes');
+    }
+    const subject = topic + ' – ' + name;
+
+    whatsapp.href = 'https://wa.me/41762664415?text=' +
+      encodeURIComponent(subject + '\n\n' + lines.join('\n'));
+    status.hidden = false;
+    window.location.href = 'mailto:contact@expressivesinging.ch?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
   });
 }
 
