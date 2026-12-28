@@ -1356,7 +1356,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .trio img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 60%; }
 
 /* Upright photographs keep their faces when cropped */
-.two-col-img img[src*="masterclass"] { aspect-ratio: 4 / 5; object-position: center 25%; }
+.two-col-img img[src*="masterclass"], .two-col-img img[src*="imane-el-baladi"] { aspect-ratio: 4 / 5; object-position: center 25%; }
 .two-col-img img[src*="en-cercle"] { object-position: center 10%; }
 .ig-tile img { object-position: center 14%; }
 .ig-feed { max-width: none; }
