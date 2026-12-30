@@ -1523,3 +1523,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .reviews-summary figcaption { margin: 12px 0 18px; }
 .reviews-summary figcaption strong { color: var(--forest); font-weight: 600; }
 @media (max-width: 680px) { .reviews-summary { grid-template-columns: 1fr; } }
+/* Four class cards in a row: reserve two-line titles, prices notes and buttons so rows line up */
+@media (min-width: 1041px) {
+  .classes-grid:not(.classes-grid--3) .class-card-header h3 { min-height: 2.3em; }
+  .classes-grid:not(.classes-grid--3) .class-card-tag { min-height: 7.2em; }
+  .classes-grid:not(.classes-grid--3) .class-price-sub { min-height: 3.4em; }
+  .classes-grid:not(.classes-grid--3) .class-card-body .btn { min-height: 68px; }
+}
