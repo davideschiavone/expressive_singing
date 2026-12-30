@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap"></noscript>
-  <link rel="stylesheet" href="../style.css?v=17">
+  <link rel="stylesheet" href="../style.css?v=18">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -187,7 +187,7 @@
 
   <!-- ANNOUNCEMENT: hides itself after data-until (main.js) -->
   <aside class="strip" data-until="2027-01-25T20:30:00+01:00" aria-label="Announcement" data-en-aria-label="Announcement">
-    <p><strong data-en="Join our discovery session on January 25 at 20:30." data-fr="Rejoignez notre séance découverte le 25 janvier à 20h30.">Join our discovery session on January 25 at 20:30.</strong> <span data-en="Beginners welcome (CHF 35 per person)" data-fr="Débutant·es bienvenu·es (CHF 35 par personne)">Beginners welcome (CHF 35 per person)</span></p>
+    <p><strong data-en="Join our discovery session on January 25, 2027 at 20:30." data-fr="Rejoignez notre séance découverte le 25 janvier 2027 à 20h30.">Join our discovery session on January 25, 2027 at 20:30.</strong> <span data-en="Beginners welcome (CHF 35 per person)" data-fr="Débutant·es bienvenu·es (CHF 35 par personne)">Beginners welcome (CHF 35 per person)</span></p>
     <a href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%2025%20January." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20would%20like%20to%20book%20the%20discovery%20session%20on%20Monday%2025%20January." target="_blank" rel="noopener" data-en="Book my place" data-fr="Réserver ma place">Book my place</a>
   </aside>
 
@@ -215,7 +215,7 @@
   <section class="notices">
     <div class="notices-grid">
       <article class="notice notice--gold" data-until="2027-01-25T20:30:00+01:00">
-        <p class="notice-date" data-en="Monday 25 January, 8.30 pm" data-fr="Lundi 25 janvier, 20h30">Monday 25 January, 8.30 pm</p>
+        <p class="notice-date" data-en="Monday 25 January 2027, 8.30 pm" data-fr="Lundi 25 janvier 2027, 20h30">Monday 25 January 2027, 8.30 pm</p>
         <h2 data-en="Discovery session" data-fr="Séance découverte">Discovery session</h2>
         <p data-en="Come and sing a first time with the Monday evening group class. Beginners welcome, even if you have never sung in front of anyone." data-fr="Venez chanter une première fois avec le cours collectif du lundi soir. Débutant·es bienvenu·es, même si vous n’avez jamais chanté devant quelqu’un.">Come and sing a first time with the Monday evening group class. Beginners welcome, even if you have never sung in front of anyone.</p>
         <p class="notice-place" data-en="Shanti Club, Rue des Grottes 28" data-fr="Shanti Club, Rue des Grottes 28">Shanti Club, Rue des Grottes 28</p>
@@ -225,7 +225,7 @@
       <article class="notice notice--stage">
         <p class="notice-date" data-en="Wednesdays, 4 to 5 pm" data-fr="Le mercredi, de 16h à 17h">Wednesdays, 4 to 5 pm</p>
         <h2 data-en="Musical theatre for children" data-fr="Comédie musicale pour enfants">Musical theatre for children</h2>
-        <p data-en="Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January, with a free trial class." data-fr="Chanter, jouer, bouger ensemble : un cours pour les 6 à 10 ans, ouvert à toutes les écoles. Dès le 13 janvier, et le cours d’essai est gratuit.">Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January, with a free trial class.</p>
+        <p data-en="Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January 2027, with a free trial class." data-fr="Chanter, jouer, bouger ensemble : un cours pour les 6 à 10 ans, ouvert à toutes les écoles. Dès le 13 janvier 2027, et le cours d’essai est gratuit.">Singing, acting and moving together: a class for ages 6 to 10, open to children from every school. From 13 January 2027, with a free trial class.</p>
         <p class="notice-place" data-en="École de Chandieu, Geneva" data-fr="École de Chandieu, Genève">École de Chandieu, Geneva</p>
         <p class="notice-price"><span>CHF 350</span> <small data-en="per semester, early bird price" data-fr="le semestre, tarif early bird">per semester, early bird price</small></p>
         <a class="btn btn-gold" href="comedie-musicale-enfants-geneve.html" data-en="Discover the class" data-fr="Découvrir le cours">Discover the class</a>
@@ -287,9 +287,8 @@
   </section>
 
   <!-- REVIEWS
-       The four cards live in a <template>, so nobody sees them online while they
-       are empty (main.js shows them at localhost/?avis only). Once a card holds a real
-       review, move it from the <template> to the .reviews-grid just above it.
+       Only real reviews here, never placeholders. To add full reviews, put
+       <figure class="review"> cards in a <div class="reviews-grid"> after the summary.
        No Review/AggregateRating JSON-LD: Google ignores a business's own markup
        about itself. -->
   <section class="reviews" id="avis">
@@ -307,29 +306,6 @@
           <p data-en="What our students often mention: attentive listening, kindness, clear explanations and a method that adapts to every voice." data-fr="Ce que nos élèves évoquent souvent : l’écoute, la bienveillance, des explications claires et une méthode qui s’adapte à chaque voix.">What our students often mention: attentive listening, kindness, clear explanations and a method that adapts to every voice.</p>
         </figure>
       </div>
-      <div class="reviews-grid"></div>
-      <template id="reviewsTodo">
-          <figure class="review">
-            <p class="review-stars" role="img" aria-label="5 out of 5 stars" data-en-aria-label="5 out of 5 stars">★★★★★</p>
-            <blockquote><p data-en="[REVIEW 1: English translation of the review]" data-fr="[AVIS 1 : coller ici le texte exact de l’avis]">[REVIEW 1: English translation of the review]</p></blockquote>
-            <figcaption><strong>[Prénom N.]</strong> <span data-en="[Google or Superprof review]" data-fr="[avis Google ou Superprof]">[Google or Superprof review]</span></figcaption>
-          </figure>
-          <figure class="review">
-            <p class="review-stars" role="img" aria-label="5 out of 5 stars" data-en-aria-label="5 out of 5 stars">★★★★★</p>
-            <blockquote><p data-en="[REVIEW 2: English translation of the review]" data-fr="[AVIS 2 : coller ici le texte exact de l’avis]">[REVIEW 2: English translation of the review]</p></blockquote>
-            <figcaption><strong>[Prénom N.]</strong> <span data-en="[Google or Superprof review]" data-fr="[avis Google ou Superprof]">[Google or Superprof review]</span></figcaption>
-          </figure>
-          <figure class="review">
-            <p class="review-stars" role="img" aria-label="5 out of 5 stars" data-en-aria-label="5 out of 5 stars">★★★★★</p>
-            <blockquote><p data-en="[REVIEW 3: English translation of the review]" data-fr="[AVIS 3 : coller ici le texte exact de l’avis]">[REVIEW 3: English translation of the review]</p></blockquote>
-            <figcaption><strong>[Prénom N.]</strong> <span data-en="[Google or Superprof review]" data-fr="[avis Google ou Superprof]">[Google or Superprof review]</span></figcaption>
-          </figure>
-          <figure class="review">
-            <p class="review-stars" role="img" aria-label="5 out of 5 stars" data-en-aria-label="5 out of 5 stars">★★★★★</p>
-            <blockquote><p data-en="[REVIEW 4: English translation of the review]" data-fr="[AVIS 4 : coller ici le texte exact de l’avis]">[REVIEW 4: English translation of the review]</p></blockquote>
-            <figcaption><strong>[Prénom N.]</strong> <span data-en="[Google or Superprof review]" data-fr="[avis Google ou Superprof]">[Google or Superprof review]</span></figcaption>
-          </figure>
-      </template>
       <div class="reviews-links">
         <a class="btn btn-outline" href="https://maps.app.goo.gl/pj3zYJuyVDAbwy99A" target="_blank" rel="noopener" data-en="Read Google reviews" data-fr="Lire les avis Google">Read Google reviews</a>
         <a class="btn btn-outline" href="https://www.superprof.ch/chantez-douche-pluie-voiture-cest-officiel-musique-peau.html" target="_blank" rel="noopener" data-en="Read Superprof reviews" data-fr="Lire les avis Superprof">Read Superprof reviews</a>
@@ -444,7 +420,7 @@
         <a href="contact.html" data-en="Partnerships" data-fr="Partenariats">Partnerships</a>
       </div>
       <div class="footer-links-group">
-        <p class="footer-group-title" data-en="Connect" data-fr="Se connecter">Connect</p>
+        <p class="footer-group-title" data-en="Quick links" data-fr="Liens rapides">Quick links</p>
         <a href="association.html#membership" data-en="Become a Member" data-fr="Devenir membre">Become a Member</a>
         <a href="classes.html" data-en="Classes" data-fr="Cours">Classes</a>
         <a href="events.html" data-en="Events" data-fr="Événements">Events</a>
@@ -465,6 +441,6 @@
     </div>
   </footer>
 
-  <script src="../main.js?v=6" defer></script>
+  <script src="../main.js?v=7" defer></script>
 </body>
 </html>

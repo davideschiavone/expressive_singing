@@ -1464,7 +1464,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .formulas-group { font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; color: var(--forest); margin: 48px 0 6px; }
 .formulas { list-style: none; border-top: 1px solid var(--forest); }
 .formula { display: grid; grid-template-columns: 1fr 240px 130px; gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
-.formula h4 { font-size: 1.2rem; color: var(--charcoal); }
+.formula h5 { font-size: 1.2rem; color: var(--charcoal); }
 .formula-text p { color: var(--muted); max-width: 34em; }
 .formula-price span { display: block; font-family: var(--font-display); font-size: 1.6rem; line-height: 1.2; color: var(--forest); }
 .formula-price small { font-size: 0.95rem; color: var(--muted); }
@@ -1473,21 +1473,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .formulas-rules { margin-top: 32px; max-width: 44em; color: var(--muted); }
 .formulas-rules p + p { margin-top: 10px; }
 
-/* ---- BOOKING CHOICES (Cal.com) ---- */
-.cal-choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; }
-.cal-choice { display: block; padding: 22px 24px; border: 1px solid var(--line); background: var(--white); color: var(--charcoal); }
-.cal-choice:hover { border-color: var(--forest); }
-.cal-choice strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--forest); }
-.cal-choice span { color: var(--muted); }
-.cal-choice[aria-current] { background: var(--forest); border-color: var(--forest); }
-.cal-choice[aria-current] strong, .cal-choice[aria-current] span { color: var(--white); }
+/* ---- BOOKING (Cal.com) ---- */
+.class-card:has([aria-current]) { border-color: var(--forest); box-shadow: inset 0 0 0 1px var(--forest); }
+.jump { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 3vw, 28px); margin: 20px 0 28px; }
+.jump a { color: var(--forest); font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 6px; padding: 10px 0; }
+.formulas-block { margin-top: clamp(48px, 6vw, 80px); }
+.formulas-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.1rem); color: var(--forest); margin-bottom: 12px; }
+.formulas-more { margin-top: 24px; border-top: 1px solid var(--forest); border-bottom: 1px solid var(--forest); }
+.formulas-more[open] { border-bottom: 0; }
+.formulas-more summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px 0; font-weight: 600; font-size: 1.1rem; color: var(--forest); }
+.formulas-more summary::-webkit-details-marker { display: none; }
+.formulas-more summary::after { content: '+'; font-family: var(--font-display); font-size: 1.6rem; line-height: 1; }
+.formulas-more[open] summary::after { content: '\2013'; }
+.formulas-more .formulas-group:first-of-type { margin-top: 20px; }
+.pros-cta { margin: 4px 0 36px; }
 .booking-calendar { margin-top: 28px; min-height: 620px; }
 @media (max-width: 700px) {
   .formula { grid-template-columns: 1fr auto; gap: 14px 18px; }
   .formula-text { grid-column: 1 / -1; }
-  .cal-choices { grid-template-columns: 1fr; gap: 10px; }
 }
-#book, #formules { scroll-margin-top: 24px; }
+#book, #formules, #enfants, #pros, #appel-gratuit, #booking-calendar { scroll-margin-top: calc(var(--nav-h) + 16px); }
 
 /* ---- HOME: audience line, reviews, about ---- */
 .course-row div .course-for { color: var(--charcoal); font-weight: 500; margin-bottom: 4px; }
