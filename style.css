@@ -1338,6 +1338,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .class-card-tag { color: var(--muted); font-size: 0.95rem; min-height: 4.4em; }
 .class-price-amount { color: var(--forest); font-weight: 400; }
 .class-card-body .btn { min-height: 52px; }
+.class-card-body .btn + .text-link { align-self: flex-start; margin: 18px 0 14px; }
 .membership-card { border-width: 1px; color: var(--charcoal); }
 .membership-price { color: var(--forest); font-family: var(--font-display); font-weight: 400; }
 .profile-card { background: none; }
