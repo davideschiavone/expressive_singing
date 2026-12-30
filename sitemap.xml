@@ -110,6 +110,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/company.html"/>
   </url>
   <url>
+    <loc>https://expressivesinging.ch/conditions-de-vente.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/conditions-de-vente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expressivesinging.ch/en/conditions-de-vente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/conditions-de-vente.html"/>
+  </url>
+  <url>
+    <loc>https://expressivesinging.ch/en/conditions-de-vente.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/conditions-de-vente.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expressivesinging.ch/en/conditions-de-vente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expressivesinging.ch/conditions-de-vente.html"/>
+  </url>
+  <url>
     <loc>https://expressivesinging.ch/confidentialite.html</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://expressivesinging.ch/confidentialite.html"/>
