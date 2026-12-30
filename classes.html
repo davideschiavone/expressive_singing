@@ -477,6 +477,7 @@
       </ul>
     <div class="formulas-rules">
       <p><span data-en="Is your time slot already agreed? You can pay online, on Stripe’s secure page." data-fr="Votre horaire est déjà fixé avec nous ? Vous pouvez payer en ligne, sur la page sécurisée de Stripe.">Votre horaire est déjà fixé avec nous ? Vous pouvez payer en ligne, sur la page sécurisée de Stripe.</span> <a class="text-link" href="https://wa.me/41762664415?text=Bonjour%2C%20j%27ai%20une%20question%20sur%20les%20formules." data-en-href="https://wa.me/41762664415?text=Hello%2C%20I%20have%20a%20question%20about%20the%20packs%20and%20subscriptions." target="_blank" rel="noopener" data-en="A question? Write to us on WhatsApp" data-fr="Une question ? Écrivez-nous sur WhatsApp">Une question ? Écrivez-nous sur WhatsApp</a></p>
+      <p data-en="These options are offered by Imane El Baladi, who receives your payment." data-fr="Ces formules sont proposées par Imane El Baladi, à qui votre paiement est versé.">Ces formules sont proposées par Imane El Baladi, à qui votre paiement est versé.</p>
       <p data-en="A session can be moved up to 48 hours before; after that, it is counted. Monthly subscriptions can be ended with 30 days’ notice." data-fr="Une séance peut être déplacée jusqu’à 48 heures avant ; passé ce délai, elle est due. Les abonnements mensuels s’arrêtent avec un préavis de 30 jours.">Une séance peut être déplacée jusqu’à 48 heures avant ; passé ce délai, elle est due. Les abonnements mensuels s’arrêtent avec un préavis de 30 jours.</p>
     </div>
       </details>
@@ -611,6 +612,8 @@
     PAYMENT LINKS (packs, subscriptions, session for two)
     ============================================================
     Paste the Stripe Payment Link URL for each option between the quotes.
+    These links belong to Imane El Baladi's own Stripe account (lessons), not to
+    the association's account.
     If a URL is emptied, or without JavaScript, the button opens WhatsApp with
     the option filled in.
     Yearly: Stripe does not stop by itself after 12 payments. Set the end date
@@ -621,13 +624,13 @@
   -->
   <script>
     window.BOOKING_LINKS = {
-      pack4:           "https://buy.stripe.com/3cI14q8U2ats89o5TW2oE08",  // CHF 270, one-time
-      pack8:           "https://buy.stripe.com/dRm9AWb2aeJI4Xcaac2oE09",  // CHF 520, one-time
-      pack12:          "https://buy.stripe.com/6oUdRcb2a5982P4fuw2oE0a",  // CHF 750, one-time
-      monthly_private: "https://buy.stripe.com/bJebJ4daiats61g9682oE0c",  // CHF 260 / month
-      monthly_group:   "https://buy.stripe.com/8x2bJ46LU8lkfBQfuw2oE0d",  // CHF 175 / month
-      yearly:          "https://buy.stripe.com/8x2fZk8U2atsexM2HK2oE0e",  // CHF 200 / month, 12 months
-      duo:             "https://buy.stripe.com/9B6aF0b2a7hg9ds1DG2oE0b"   // CHF 100, one-time
+      pack4:           "https://buy.stripe.com/fZu3cp5RhckM9r17wlgIo00",  // CHF 270, one-time
+      pack8:           "https://buy.stripe.com/bJeaER4NdgB29r1g2RgIo01",  // CHF 520, one-time
+      pack12:          "https://buy.stripe.com/eVqcMZdjJ70sdHh7wlgIo02",  // CHF 750, one-time
+      monthly_private: "https://buy.stripe.com/5kQ4gt6Vl70sdHh03TgIo04",  // CHF 260 / month
+      monthly_group:   "https://buy.stripe.com/cNi00d4Nd1G8dHhcQFgIo05",  // CHF 175 / month
+      yearly:          "https://buy.stripe.com/bJe14hgvV84wfPp5odgIo06",  // CHF 200 / month, 12 months
+      duo:             "https://buy.stripe.com/7sY4gt2F5esU0UveYNgIo03"   // CHF 100, one-time
     };
     document.querySelectorAll('[data-book]').forEach(function (a) {
       var url = window.BOOKING_LINKS[a.getAttribute('data-book')];
